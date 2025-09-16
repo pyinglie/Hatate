@@ -1,0 +1,7 @@
+{
+  "item.hatate.camera": "Camera",
+  "item.hatate.geta": "Geta",
+  "gui.hatate.postcard.save": "Save",
+  "gui.hatate.postcard.exit": "Exit",
+  "command.aikey.usage": "/aikey show|set <openai|openai_base|coze> ..."
+}

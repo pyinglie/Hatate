@@ -1,0 +1,9 @@
+{
+  "item.hatate.camera": "相机",
+  "item.hatate.geta": "木屐",
+  "message.hatate.region.select.pos1": "已设置 pos1",
+  "message.hatate.region.select.pos2": "已设置 pos2",
+  "gui.hatate.postcard.save": "保存",
+  "gui.hatate.postcard.exit": "退出",
+  "command.aikey.usage": "/aikey show|set <openai|openai_base|coze> ..."
+}
